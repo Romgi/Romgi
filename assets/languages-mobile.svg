@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="330" viewBox="0 0 480 330" role="img" aria-labelledby="title desc">
 <title id="title">Programming Languages</title>
-<desc id="desc">Language distribution across 12 public owned repositories, excluding forks, archives, and the profile repo. This measures code bytes, not proficiency. TypeScript: 876,395 bytes; JavaScript: 555,613 bytes; Java: 286,725 bytes; CSS: 253,670 bytes; Python: 181,218 bytes; HTML: 156,264 bytes; PHP: 108,294 bytes; Processing: 17,176 bytes; Shell: 6,438 bytes; Batchfile: 6,326 bytes; Rust: 3,412 bytes; Go: 3,135 bytes; C++: 2,898 bytes; PowerShell: 2,588 bytes</desc>
+<desc id="desc">Language distribution across 12 public owned repositories, excluding forks, archives, and the profile repo. This measures code bytes, not proficiency. TypeScript: 959,148 bytes; JavaScript: 555,717 bytes; Java: 286,725 bytes; CSS: 266,158 bytes; Python: 181,218 bytes; HTML: 156,264 bytes; PHP: 108,294 bytes; Processing: 17,176 bytes; Shell: 6,438 bytes; Batchfile: 6,326 bytes; Rust: 3,412 bytes; Go: 3,135 bytes; C++: 2,898 bytes; PowerShell: 2,588 bytes</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}</style>
 <rect x="0.5" y="0.5" width="479" height="329" rx="14" fill="#0d1117" stroke="#263241"/>
 <text x="24" y="35" fill="#f0f6fc" font-size="22" font-weight="600" >Programming Languages</text>
 <text x="24" y="82" fill="#f0f6fc" font-size="17" font-weight="500" >TypeScript</text>
 <rect x="24" y="93" width="432" height="9" rx="4.5" fill="#263241"/>
-<rect x="24" y="93" width="153.894" height="9" rx="4.5" fill="#67e8f9"/>
+<rect x="24" y="93" width="162.141" height="9" rx="4.5" fill="#67e8f9"/>
 <text x="24" y="132" fill="#f0f6fc" font-size="17" font-weight="500" >JavaScript</text>
 <rect x="24" y="143" width="432" height="9" rx="4.5" fill="#263241"/>
-<rect x="24" y="143" width="97.565" height="9" rx="4.5" fill="#a7f3d0"/>
+<rect x="24" y="143" width="93.942" height="9" rx="4.5" fill="#a7f3d0"/>
 <text x="24" y="182" fill="#f0f6fc" font-size="17" font-weight="500" >Java</text>
 <rect x="24" y="193" width="432" height="9" rx="4.5" fill="#263241"/>
-<rect x="24" y="193" width="50.349" height="9" rx="4.5" fill="#a5b4fc"/>
+<rect x="24" y="193" width="48.470" height="9" rx="4.5" fill="#a5b4fc"/>
 <text x="24" y="232" fill="#f0f6fc" font-size="17" font-weight="500" >CSS</text>
 <rect x="24" y="243" width="432" height="9" rx="4.5" fill="#263241"/>
-<rect x="24" y="243" width="44.544" height="9" rx="4.5" fill="#fbbf77"/>
+<rect x="24" y="243" width="44.993" height="9" rx="4.5" fill="#fbbf77"/>
 <text x="24" y="282" fill="#f0f6fc" font-size="17" font-weight="500" >Python</text>
 <rect x="24" y="293" width="432" height="9" rx="4.5" fill="#263241"/>
-<rect x="24" y="293" width="31.822" height="9" rx="4.5" fill="#f0abfc"/>
+<rect x="24" y="293" width="30.634" height="9" rx="4.5" fill="#f0abfc"/>
 </svg>

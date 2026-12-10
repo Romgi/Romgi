@@ -1,39 +1,39 @@
 # Public profile data
 
-Updated 2026-12-09 (UTC).
+Updated 2026-12-10 (UTC).
 
 ## Contribution activity
 
-The calendar covers exactly 365 days: **2025-12-10 through 2026-12-09**, inclusive.
+The calendar covers exactly 365 days: **2025-12-11 through 2026-12-10**, inclusive.
 
 | Metric | Value |
 | --- | ---: |
-| Contributions | 635 |
-| Active days | 117 |
+| Contributions | 648 |
+| Active days | 119 |
 | Longest consecutive streak within this period | 7 days |
 
 Source: [GitHub's public contribution calendar](https://github.com/users/Romgi/contributions), fetched without authentication. These are the counts visible to any visitor. They can include anonymized private activity if the account publicly shares it. GitHub's native calendar sometimes includes additional days to complete its first week; this widget uses exactly 365 days.
 
 ## Languages
 
-**2,460,152 code bytes** across **12 public, owned repositories**. Forks, archived repositories, and this profile repository are excluded. These percentages describe repository code bytes, not proficiency or time spent.
+**2,555,497 code bytes** across **12 public, owned repositories**. Forks, archived repositories, and this profile repository are excluded. These percentages describe repository code bytes, not proficiency or time spent.
 
 | Language | Code bytes | Share |
 | --- | ---: | ---: |
-| TypeScript | 876,395 | 35.62% |
-| JavaScript | 555,613 | 22.58% |
-| Java | 286,725 | 11.65% |
-| CSS | 253,670 | 10.31% |
-| Python | 181,218 | 7.37% |
-| HTML | 156,264 | 6.35% |
-| PHP | 108,294 | 4.40% |
-| Processing | 17,176 | 0.70% |
-| Shell | 6,438 | 0.26% |
-| Batchfile | 6,326 | 0.26% |
-| Rust | 3,412 | 0.14% |
-| Go | 3,135 | 0.13% |
-| C++ | 2,898 | 0.12% |
-| PowerShell | 2,588 | 0.11% |
+| TypeScript | 959,148 | 37.53% |
+| JavaScript | 555,717 | 21.75% |
+| Java | 286,725 | 11.22% |
+| CSS | 266,158 | 10.42% |
+| Python | 181,218 | 7.09% |
+| HTML | 156,264 | 6.11% |
+| PHP | 108,294 | 4.24% |
+| Processing | 17,176 | 0.67% |
+| Shell | 6,438 | 0.25% |
+| Batchfile | 6,326 | 0.25% |
+| Rust | 3,412 | 0.13% |
+| Go | 3,135 | 0.12% |
+| C++ | 2,898 | 0.11% |
+| PowerShell | 2,588 | 0.10% |
 
 Source: [GitHub's public repository API](https://api.github.com/users/Romgi/repos?type=owner&per_page=100) and each eligible repository's `/languages` endpoint. The graphical widget groups smaller languages as Other when needed; this table includes every language.
 
@@ -42,7 +42,6 @@ Source: [GitHub's public repository API](https://api.github.com/users/Romgi/repo
 
 | Date | Contributions |
 | --- | ---: |
-| 2025-12-10 | 0 |
 | 2025-12-11 | 0 |
 | 2025-12-12 | 3 |
 | 2025-12-13 | 8 |
@@ -406,6 +405,7 @@ Source: [GitHub's public repository API](https://api.github.com/users/Romgi/repo
 | 2026-12-06 | 0 |
 | 2026-12-07 | 0 |
 | 2026-12-08 | 0 |
-| 2026-12-09 | 0 |
+| 2026-12-09 | 7 |
+| 2026-12-10 | 6 |
 
 </details>
