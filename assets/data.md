@@ -1,15 +1,15 @@
 # Public profile data
 
-Updated 2026-12-11 (UTC).
+Updated 2026-12-12 (UTC).
 
 ## Contribution activity
 
-The calendar covers exactly 365 days: **2025-12-12 through 2026-12-11**, inclusive.
+The calendar covers exactly 365 days: **2025-12-13 through 2026-12-12**, inclusive.
 
 | Metric | Value |
 | --- | ---: |
-| Contributions | 648 |
-| Active days | 119 |
+| Contributions | 645 |
+| Active days | 118 |
 | Longest consecutive streak within this period | 7 days |
 
 Source: [GitHub's public contribution calendar](https://github.com/users/Romgi/contributions), fetched without authentication. These are the counts visible to any visitor. They can include anonymized private activity if the account publicly shares it. GitHub's native calendar sometimes includes additional days to complete its first week; this widget uses exactly 365 days.
@@ -42,7 +42,6 @@ Source: [GitHub's public repository API](https://api.github.com/users/Romgi/repo
 
 | Date | Contributions |
 | --- | ---: |
-| 2025-12-12 | 3 |
 | 2025-12-13 | 8 |
 | 2025-12-14 | 0 |
 | 2025-12-15 | 0 |
@@ -407,5 +406,6 @@ Source: [GitHub's public repository API](https://api.github.com/users/Romgi/repo
 | 2026-12-09 | 7 |
 | 2026-12-10 | 6 |
 | 2026-12-11 | 0 |
+| 2026-12-12 | 0 |
 
 </details>
