@@ -1,10 +1,10 @@
 # Public profile data
 
-Updated 2026-12-29 (UTC).
+Updated 2026-12-30 (UTC).
 
 ## Contribution activity
 
-The calendar covers exactly 365 days: **2025-12-30 through 2026-12-29**, inclusive.
+The calendar covers exactly 365 days: **2025-12-31 through 2026-12-30**, inclusive.
 
 | Metric | Value |
 | --- | ---: |
@@ -42,7 +42,6 @@ Source: [GitHub's public repository API](https://api.github.com/users/Romgi/repo
 
 | Date | Contributions |
 | --- | ---: |
-| 2025-12-30 | 0 |
 | 2025-12-31 | 0 |
 | 2026-01-01 | 0 |
 | 2026-01-02 | 0 |
@@ -407,5 +406,6 @@ Source: [GitHub's public repository API](https://api.github.com/users/Romgi/repo
 | 2026-12-27 | 0 |
 | 2026-12-28 | 0 |
 | 2026-12-29 | 0 |
+| 2026-12-30 | 0 |
 
 </details>
